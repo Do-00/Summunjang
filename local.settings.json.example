@@ -1,0 +1,18 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "",
+    "MODE": "audit",
+    "EVENT_PATH_ENABLED": "true",
+    "SUBSCRIPTION_ID": "",
+    "TARGET_RG": "rg-target",
+    "GUARD_TABLE_ENDPOINT": "",
+    "MI_OBJECT_ID": "",
+    "WEBHOOK_URL": "",
+    "RECHECK_INTERVAL_SEC": "5",
+    "RECHECK_COUNT": "3",
+    "QUEUE_NAME": "config-events",
+    "ServiceBusConnection__fullyQualifiedNamespace": ""
+  }
+}

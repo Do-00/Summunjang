@@ -1,0 +1,6 @@
+# 공개 대시보드 Function App 의존 패키지 (원격 빌드가 설치한다)
+azure-functions
+azure-identity==1.27.0
+azure-data-tables==12.7.0
+azure-monitor-query==1.4.1
+azure-mgmt-compute==39.1.0

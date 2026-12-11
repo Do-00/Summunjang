@@ -1,0 +1,6 @@
+# Function App에 배포되는 의존 패키지 (원격 빌드가 설치한다)
+azure-functions
+azure-identity==1.27.0
+azure-mgmt-storage==25.3.0
+azure-mgmt-network==33.1.0
+azure-data-tables==12.7.0

@@ -1,0 +1,24 @@
+.git*
+.venv
+.env
+env.sh
+env.sh.example
+.env.example
+local.settings.json
+local.settings.json.example
+__pycache__
+.pytest_cache
+tests
+scripts
+roles
+results
+fake_data
+events_raw
+requirements-dev.txt
+*.md
+pytest.ini
+
+# 수문장 프로젝트 폴더용 추가 (가드 앱에 함께 올라가지 않게)
+.claude
+docs
+dashboard_app

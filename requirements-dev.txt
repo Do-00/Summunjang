@@ -1,0 +1,5 @@
+# 노트북에서만 쓰는 것 (테스트, 스크립트)
+-r requirements.txt
+pytest
+azure-servicebus
+matplotlib
